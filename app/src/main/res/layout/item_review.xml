@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="12dp"
+    android:background="@drawable/bg_card"
+    android:layout_marginBottom="8dp"
+    android:gravity="center_vertical">
+
+    <!-- Avatar -->
+    <ImageView
+        android:id="@+id/imgAvatar"
+        android:layout_width="36dp"
+        android:layout_height="36dp"
+        android:src="@drawable/ic_user"
+        android:scaleType="centerCrop"
+        android:layout_marginEnd="12dp"
+        android:background="@drawable/bg_avatar_circle" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_weight="1"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Tên và ngày -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/tvName"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:text="Nguyễn Nhật Chương"
+                android:textStyle="bold"
+                android:textColor="#000000" />
+
+            <!-- Nút Sửa -->
+            <ImageView
+                android:id="@+id/btnEditReview"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@drawable/ic_edit"
+                android:layout_marginStart="8dp"
+                android:visibility="gone"
+                android:contentDescription="Sửa"/>
+
+            <!-- Nút Xóa -->
+            <ImageView
+                android:id="@+id/btnDeleteReview"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@drawable/ic_delete"
+                android:layout_marginStart="8dp"
+                android:visibility="gone"
+                android:contentDescription="Xóa"/>
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvDate"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="09/04/2025"
+            android:textColor="#888888"
+            android:textSize="12sp" />
+
+        <!-- Nội dung -->
+        <TextView
+            android:id="@+id/tvContent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Anh chủ xe rất nhiệt tình..."
+            android:textColor="#333333"
+            android:textSize="14sp"/>
+    </LinearLayout>
+
+    <!-- Sao -->
+    <TextView
+        android:id="@+id/tvStarr"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="★ 5"
+        android:textColor="#FFD700"
+        android:textStyle="bold"
+        android:layout_marginStart="8dp" />
+</LinearLayout>
